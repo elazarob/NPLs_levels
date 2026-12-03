@@ -46,9 +46,9 @@ However, the COVID-19 pandemic (declared on March 11, 2020) and the war in Ukrai
 > *Update the folder and file names below to match your actual repository.*
 
 ```text
-├── data/                  # Raw and processed datasets (if shareable)
-├── notebooks/ or src/      # Python scripts/notebooks for cleaning, EDA, tuning, and modeling
-├── dashboard/             # Dashboard files or screenshots (if included)
-├── results/               # Evaluation metrics, error comparisons, and plots
-├── requirements.txt       # Python dependencies
+├── data/                  #
+├── notebooks/ or src/      #
+├── dashboard/             # 
+├── results/               # 
+├── requirements.txt       # 
 └── README.md
